@@ -8,6 +8,14 @@
 
 Vaadin Flow Java integration of [@gugadev/wc-stories](https://www.npmjs.com/package/@gugadev/wc-stories)
 
+## Features
+
+* Displays a list of images as stories, in the style of social media stories
+* Each story is shown for a configurable duration, with a progress bar, and then moves on to the next one (after the last one, it starts over)
+* Click to go to the previous or next story
+* Configurable starting story, size, border radius and shadow
+* Optional placeholder for each story, shown until its image is loaded
+
 ## Supported versions
 
 | Vaadin Version | Add-on Version |
@@ -17,7 +25,7 @@ Vaadin Flow Java integration of [@gugadev/wc-stories](https://www.npmjs.com/pack
 
 ## Online demo
 
-[Online demo here](https://addonsv24.flowingcode.com/wcstories)
+[Online demo here](https://addonsv25.flowingcode.com/wcstories)
 
 ## Download release
 
